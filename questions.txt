@@ -1,0 +1,7 @@
+“What is the status of request 192?”
+“What happened to request 802?”
+“How many requests failed for dataset rds_db.finance?”
+“How many requests are stuck for dataset rds_db.products?”
+“How many requests failed across all datasets?”
+“Show me the requests for user <user ID>.”
+“What does the log say about request 4?”
